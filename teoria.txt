@@ -1,0 +1,18 @@
+1. React native es un framework que trabaja con React y JavaScript. Permite crear aplicaciones móviles para distintintos 
+sistemas operativos.
+2. Software diseñado especialmente para dispositivos móviles. Ejemplos: Instagram y Facebook.
+3.  Aplicaciones nativas: Diseñadas para un sistema operativo en especifico.
+    Aplicaciones híbridas: Diseñadas para varios sistemas operativos.
+    Aplicaciones web: Diseñadas para navegadores web.
+    La principal diferencia es que las aplicaciones nativas tienen mejor rendimiento y acceso a las funciones del 
+    dispositivo a diferencia de las híbridas y web.
+4.  View: Componente utilizado para contener a otros componentes.
+    Text: Componente utilizado para mostrar texto.
+    Image: Componente utilizado para mostrar imágenes.
+    TextInput: Componente utilizado para ingresar texto.
+5.  useState es un modificador de datos, usamos useState para manejar el estado de los componentes en diferentes 
+    situaciones. Ejemplo: si queremos que un botón cambie de color al ser presionado, usamos useState para manejar 
+    el estado del botón.
+6.  a. Es importante usar estados para controlar distintas situaciones que se puedan presentar en la aplicación.
+    b. Si una app no tuviera estados dinamicos seria una app estatica. 
+    c. Para manejar datos como numeros que pueden subir o bajar a lo largo del tiempo.
