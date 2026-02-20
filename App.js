@@ -14,10 +14,12 @@ const App = () => {
   const [visibleStory, setVisibleStory] = useState(false);
   const [numberViews, setNumberViews] = useState(0);
   const [storySeen, setStorySeen] = useState(false);
+  const [storyColor, setStoryColor] = useState('red');
 
   const handleVisibleStory = () => {
     setVisibleStory(!visibleStory);
     setNumberViews(numberViews + 1);
+    setStoryColor('#E0E4E7');
   };
   const handleCloseStory = () => {
     setVisibleStory(false);
@@ -119,7 +121,7 @@ const App = () => {
 
         <TouchableOpacity onPress={handleVisibleStory} style={styles.story}>
           <Image
-            style={styles.storyPhoto}
+            style={[styles.storyPhoto, { borderColor: storyColor }]}
             source={require('./assets/images/greece.jpg')}
             resizeMode="contain"
           />
@@ -434,7 +436,6 @@ const styles = StyleSheet.create({
     height: 70,
     borderRadius: 50,
     borderWidth: 4,
-    borderColor: '#5A5A5A',
   },
   sectionsContainer: {
     flex: 1.2,
